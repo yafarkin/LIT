@@ -1,0 +1,24 @@
+{
+  "mode": "nonlinear",
+  "shape": [320, 320],
+  "fine_shape": [  400, 400],
+  "fine_a": 0.8,
+  "large_shape": [480, 480],
+  "end": 192,
+  "extended_end": 320,
+  "sample_interval": 0.8,
+  "distances": [10, 14, 18],
+  "collision_distance": 18,
+  "collision_speed_fraction": 0.08,
+  "core_radius": 4,
+  "observation_radius": 93,
+  "candidate_amplitude": 0.45,
+  "valley_threshold": 0.67,
+  "minimum_motion": 0.15,
+  "minimum_cycle_prominence": 0.5,
+  "demo": {
+    "selection": "best resolved pair, otherwise clearest interaction from rest",
+    "camera": {"xlim": [-35, 35], "ylim": [-23, 23], "view": "energy", "energy_limits": [0.00001, 1.9]},
+    "overview_times": 4
+  }
+}

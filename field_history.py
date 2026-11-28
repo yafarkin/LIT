@@ -82,6 +82,12 @@ class HistoryWriter:
             previous, current, following, self.spec.mode)
         self.positions[track] = index + 1
 
+    def add_series(self, name, time, values):
+        """Store diagnostics on their own time grid, retaining undefined values."""
+        series = self.file.require_group(f"series/{name}")
+        series["time"] = time
+        series["values"] = values
+
     def __exit__(self, kind, value, traceback):
         try:
             self.file.close()
@@ -106,6 +112,10 @@ class HistoryReader:
                 or not np.isfinite(self.times).all() or np.any(np.diff(self.times) <= 0)):
             raise ValueError("Invalid history time stamps")
         self.file = file
+
+    def series(self, name):
+        diagnostic = self.file[f"series/{name}"]
+        return diagnostic["time"][:], diagnostic["values"][:]
 
     def frame_data(self, track, index):
         group = self.file[f"tracks/{track}"]

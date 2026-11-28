@@ -1,0 +1,19 @@
+{
+  "solver_success": true,
+  "solver_status": 0,
+  "message": "The algorithm converged to the desired accuracy.",
+  "solver_nodes": 836,
+  "omega_squared": 0.6,
+  "omega": 0.7745966692414834,
+  "center": 1.0301391564663622,
+  "peak": 1.0301391564663622,
+  "minimum": 2.1180915305184167e-28,
+  "boundary_radius": 40,
+  "boundary_value": 2.1180915305184167e-28,
+  "tail_at_boundary_minus_five": 6.984549421236931e-10,
+  "boundary_derivative": -3.506162057334284e-11,
+  "center_derivative": 0.0,
+  "max_collocation_rms_residual": 9.971459207089521e-09,
+  "max_absolute_sampled_residual": 1.4725785119074075e-08,
+  "accepted": true
+}

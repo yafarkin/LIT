@@ -87,16 +87,52 @@ class FramePainter:
         self.tracks = history.camera.get("show_tracks", list(history.tracks))
         self.xlim, self.ylim = history.camera["xlim"], history.camera["ylim"]
         columns, gap = len(self.tracks), 12
-        max_width, max_height = (WIDTH - (columns + 1) * gap) // columns, HEIGHT - 108
+        self.series = history.camera.get("series")
+        self.field_width = 590 if self.series else WIDTH
+        if self.series and columns != 1:
+            raise ValueError("A diagnostic side panel requires one field track")
+        max_width, max_height = (self.field_width - (columns + 1) * gap) // columns, HEIGHT - 108
         ratio = (self.xlim[1] - self.xlim[0]) / (self.ylim[1] - self.ylim[0])
         self.width = min(max_width, round(max_height * ratio))
         self.height = min(max_height, round(self.width / ratio))
         self.center_y = 67 + (max_height - self.height) // 2
-        self.x = (WIDTH - (self.width * columns + (columns - 1) * gap)) // 2
+        self.x = (self.field_width - (self.width * columns + (columns - 1) * gap)) // 2
         self.gap = gap
         self.indices = pixel_indices(history.grid, self.xlim, self.ylim, self.width, self.height)
         cmap = {"energy": "magma", "amplitude": "viridis", "phase": "twilight"}[view]
         self.colors = colormaps[cmap](np.linspace(0, 1, 256), bytes=True)[:, :3]
+        if self.series:
+            self.chart = self.prepare_chart()
+
+    def prepare_chart(self):
+        time, data = self.history.series(self.series["name"])
+        finite = data[np.isfinite(data)]
+        ceiling = max(1., float(finite.max()) * 1.1) if len(finite) else 1.
+        chart = self.Image.new("RGB", (WIDTH-self.field_width, HEIGHT), (16, 20, 28))
+        draw = self.Draw(chart)
+        ink = "#d4e0e9"
+        left, top, right, bottom = 43, 153, chart.width-20, 398
+        for fraction in np.linspace(0, 1, 5):
+            y = bottom-(bottom-top)*fraction
+            draw.line((left, y, right, y), fill="#354252")
+            draw.text((left-6, y), f"{fraction*ceiling:.2g}", font=self.font, fill=ink, anchor="rm")
+            x = left + (right-left)*fraction
+            draw.text((x, bottom+7), f"{time[0]+fraction*(time[-1]-time[0]):.0f}",
+                      font=self.font, fill=ink, anchor="mt")
+        draw.text((left, top-33), self.series["label"], font=self.header, fill=ink)
+        draw.text(((left+right)//2, bottom+41), "model time", font=self.font, fill=ink, anchor="mt")
+        x = left + (time-time[0])*(right-left)/(time[-1]-time[0])
+        y = bottom - data*(bottom-top)/ceiling
+        points = np.column_stack((x, y))
+        valid = np.flatnonzero(np.isfinite(data))
+        for group in np.split(valid, np.flatnonzero(np.diff(valid) > 1)+1):
+            if len(group) > 1:
+                draw.line([tuple(point) for point in points[group]], fill="#5ad7e0", width=3)
+            elif len(group) == 1:
+                i = group[0]
+                draw.ellipse((x[i]-2,y[i]-2,x[i]+2,y[i]+2), fill="#5ad7e0")
+        draw.text((left, bottom+70), "Gap: two cores unresolved", font=self.font, fill=ink)
+        return chart, (left, top, right, bottom), (time[0], time[-1])
 
     def frame(self, index):
         hist, grid = self.history, self.history.grid
@@ -120,10 +156,19 @@ class FramePainter:
                 pixels[abs(field[self.indices]) < 1e-4] = (16, 20, 28)
             left = self.x + panel * (self.width + self.gap)
             canvas.paste(self.Image.fromarray(pixels), (left, self.center_y))
+            for x0, y0 in hist.camera.get("initial_centers", []):
+                x = left + self.width*(x0-self.xlim[0])/(self.xlim[1]-self.xlim[0])
+                y = self.center_y + self.height*(self.ylim[1]-y0)/(self.ylim[1]-self.ylim[0])
+                draw.ellipse((x-7,y-7,x+7,y+7), outline="#d4e0e9", width=1)
             phase = np.angle(field.flat[abs(field).argmax()])
             diagnostic = f"E = {energy.sum():.6g}   peak-site phase = {phase:+.3f} rad"
             draw.text((left, self.center_y-23), track, fill="white", font=self.font)
             draw.text((left, self.center_y+self.height+8), diagnostic, fill="white", font=self.font)
+        if self.series:
+            chart, (left, top, right, bottom), (start, stop) = self.chart
+            canvas.paste(chart.crop((0, 57, chart.width, HEIGHT)), (self.field_width, 57))
+            x = self.field_width + left + (right-left)*(hist.times[index]-start)/(stop-start)
+            draw.line((x, top, x, bottom), fill="#f7d879", width=2)
         return canvas.tobytes()
 
 

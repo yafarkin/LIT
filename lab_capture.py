@@ -1,7 +1,9 @@
 """Shared CLI and preflight for experiment recording and optional MP4 rendering."""
 
 from contextlib import contextmanager
+from dataclasses import dataclass, replace
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 
 from field_history import HistorySpec, HistoryWriter, require_hdf5
 from video_timing import add_timing_arguments, plan_video, positive_int
@@ -29,11 +31,18 @@ def validate_capture(parser, args):
         parser.error("video timing and view options require --video; use render_video.py for an existing history")
 
 
-@contextmanager
-def experiment_capture(args, experiment, grid, end, tracks, camera, mode):
+@dataclass(frozen=True)
+class CapturePlan:
+    path: Path
+    spec: HistorySpec
+    every: int
+    h5py: object
+    binary: str | None
+
+
+def prepare_capture(args, experiment, grid, end, tracks, camera, mode):
     if not (args.record or args.video):
-        yield None
-        return
+        return None
     spec = HistorySpec(experiment, grid, round(end / grid.dt), tuple(tracks), camera, mode)
     path = args.record or args.video.with_suffix(".h5")
     if path.suffix.lower() not in (".h5", ".hdf5"):
@@ -51,15 +60,38 @@ def experiment_capture(args, experiment, grid, end, tracks, camera, mode):
     print(f"History: [{times[0]:g}, {times[-1]:g}], {len(steps)} slices, {len(tracks)} tracks, "
           f"{spec.raw_bytes(len(steps)) / 2**30:.3f} GiB uncompressed "
           f"({spec.raw_bytes(len(steps)):,} bytes).", flush=True)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with NamedTemporaryFile(dir=path.parent):
+        pass
+    binary = None
     if args.video:
-        from render_video import preflight_video, render
+        from render_video import preflight_video
 
         plan = plan_video(times, args.fps or 30., args.sim_units_per_second, args.t_start, args.t_end)
         plan.describe(times, grid.dt, every)
         binary = preflight_video(args.video, plan.fps)
         print("Preflight passed: HDF5, graphics libraries, and a real MP4 test encode.", flush=True)
-    with HistoryWriter(path, spec, every, h5py) as recorder:
+    return CapturePlan(path, spec, every, h5py, binary)
+
+
+@contextmanager
+def record_capture(args, plan, *, experiment=None, camera=None):
+    if plan is None:
+        yield None
+        return
+    spec = replace(plan.spec, experiment=experiment or plan.spec.experiment,
+                   camera=camera or plan.spec.camera)
+    with HistoryWriter(plan.path, spec, plan.every, plan.h5py) as recorder:
         yield recorder
-    print(f"Field history: {path.resolve()}", flush=True)
+    print(f"Field history: {plan.path.resolve()}", flush=True)
     if args.video:
-        render(path, args.video, args, h5py=h5py, binary=binary)
+        from render_video import render
+
+        render(plan.path, args.video, args, h5py=plan.h5py, binary=plan.binary)
+
+
+@contextmanager
+def experiment_capture(args, experiment, grid, end, tracks, camera, mode):
+    plan = prepare_capture(args, experiment, grid, end, tracks, camera, mode)
+    with record_capture(args, plan) as recorder:
+        yield recorder

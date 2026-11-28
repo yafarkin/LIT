@@ -1,0 +1,1750 @@
+{
+  "config": {
+    "mode": "nonlinear",
+    "shape": [
+      320,
+      320
+    ],
+    "fine_shape": [
+      400,
+      400
+    ],
+    "fine_a": 0.8,
+    "large_shape": [
+      480,
+      480
+    ],
+    "end": 192,
+    "extended_end": 320,
+    "sample_interval": 0.8,
+    "distances": [
+      10,
+      14,
+      18
+    ],
+    "collision_distance": 18,
+    "collision_speed_fraction": 0.08,
+    "core_radius": 4,
+    "observation_radius": 93,
+    "candidate_amplitude": 0.45,
+    "valley_threshold": 0.67,
+    "minimum_motion": 0.15,
+    "minimum_cycle_prominence": 0.5,
+    "demo": {
+      "selection": "best resolved pair, otherwise clearest interaction from rest",
+      "camera": {
+        "xlim": [
+          -35,
+          35
+        ],
+        "ylim": [
+          -23,
+          23
+        ],
+        "view": "energy",
+        "energy_limits": [
+          1e-05,
+          1.9
+        ]
+      },
+      "overview_times": 4
+    }
+  },
+  "profile": {
+    "solver_success": true,
+    "solver_status": 0,
+    "message": "The algorithm converged to the desired accuracy.",
+    "solver_nodes": 836,
+    "omega_squared": 0.6,
+    "omega": 0.7745966692414834,
+    "center": 1.0301391564663622,
+    "peak": 1.0301391564663622,
+    "minimum": 2.1180915305184167e-28,
+    "boundary_radius": 40,
+    "boundary_value": 2.1180915305184167e-28,
+    "tail_at_boundary_minus_five": 6.984549421236931e-10,
+    "boundary_derivative": -3.506162057334284e-11,
+    "center_derivative": 0.0,
+    "max_collocation_rms_residual": 9.971459207089521e-09,
+    "max_absolute_sampled_residual": 1.4725785119074075e-08,
+    "accepted": true
+  },
+  "singles": {
+    "period": 8.109747183701575,
+    "energy": 56.43421365643353,
+    "charge": 66.61608987341695,
+    "local_energy_fraction": 0.969889794727709,
+    "energy_sign_difference_max": 0.0,
+    "charge_sign_sum_max": 0.0,
+    "drift_from_measured_start": {
+      "positive": 6.298905760387726e-14,
+      "negative": 6.298905760387726e-14,
+      "offset": 0.2519723185351186
+    },
+    "max_charge_drift": 3.069544618483633e-12
+  },
+  "survey": {
+    "rest_d10_same_p0": {
+      "case": {
+        "name": "rest_d10_same_p0",
+        "distance": 10,
+        "phase_pi": 0,
+        "right_sign": 1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "approach to an unresolved structure",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 9.106771174266612,
+      "distance_min": 9.106771174266612,
+      "distance_max": 9.725767272337892,
+      "distance_last": null,
+      "distance_last_resolved": 9.65125573892308,
+      "distance_span": 0.6189960980712801,
+      "early_delta": null,
+      "median_initial_distance": 9.624709958648555,
+      "median_late_distance": null,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 4.862883636168949,
+      "resolved_fraction": 0.016597510373443983,
+      "longest_resolved_turns": 0.29594017490746927,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 0.2996940022510412,
+        "right": 0.29969400225104115
+      },
+      "first_unresolved_time": 3.2,
+      "first_sustained_unresolved": 3.2,
+      "final_states": {
+        "overlap or shallow saddle": 3,
+        "multiple maxima": 7
+      },
+      "cycles": 0,
+      "cycle_intervals": [],
+      "relative_phase_slope": null,
+      "initial_energy": 118.23339025367915,
+      "initial_charge": 142.20759822693287,
+      "initial_component_energy_sum": 112.86842731286703,
+      "initial_component_charge_sum": 133.2321797468339,
+      "initial_charge_excess": 8.975418480098966,
+      "initial_energy_excess": 5.36496294081212,
+      "max_relative_energy_drift": 0.00018893203280595926,
+      "max_charge_drift_over_controls": 3.434527024169464e-14,
+      "estimated_group_return": 272.699652019243,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 36.4
+    },
+    "rest_d10_same_p0.5": {
+      "case": {
+        "name": "rest_d10_same_p0.5",
+        "distance": 10,
+        "phase_pi": 0.5,
+        "right_sign": 1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "separation",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 9.99241913999867,
+      "distance_min": 9.640230837687717,
+      "distance_max": 38.6615358575676,
+      "distance_last": 38.6615358575676,
+      "distance_last_resolved": 38.6615358575676,
+      "distance_span": 29.021305019879883,
+      "early_delta": 0.0002373471483583245,
+      "median_initial_distance": 10.035330532184448,
+      "median_late_distance": 38.02142443271228,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 21.547759371687064,
+      "resolved_fraction": 1.0,
+      "longest_resolved_turns": 23.675213992597538,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 23.205345322804895,
+        "right": 24.796434556170322
+      },
+      "first_unresolved_time": null,
+      "first_sustained_unresolved": null,
+      "final_states": {
+        "two resolved": 10
+      },
+      "cycles": 1,
+      "cycle_intervals": [
+        [
+          14.4,
+          60.0
+        ]
+      ],
+      "relative_phase_slope": 0.05606099042704897,
+      "initial_energy": 112.69462304162595,
+      "initial_charge": 133.23217974683394,
+      "initial_component_energy_sum": 112.86842731286703,
+      "initial_component_charge_sum": 133.2321797468339,
+      "initial_charge_excess": 2.842170943040401e-14,
+      "initial_energy_excess": -0.17380427124108166,
+      "max_relative_energy_drift": 5.993906462214361e-05,
+      "max_charge_drift_over_controls": 2.794553044510557e-14,
+      "estimated_group_return": 272.699652019243,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 36.4
+    },
+    "rest_d10_same_p1": {
+      "case": {
+        "name": "rest_d10_same_p1",
+        "distance": 10,
+        "phase_pi": 1,
+        "right_sign": 1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "approach and separation",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 10.556859340711698,
+      "distance_min": 8.82099796759919,
+      "distance_max": 49.555205172800775,
+      "distance_last": 49.555205172800775,
+      "distance_last_resolved": 49.555205172800775,
+      "distance_span": 40.734207205201585,
+      "early_delta": 1.496069466997362,
+      "median_initial_distance": 10.298972319948712,
+      "median_late_distance": 48.80532297145194,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 24.77760258640042,
+      "resolved_fraction": 1.0,
+      "longest_resolved_turns": 23.675213992597538,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 23.655793186219885,
+        "right": 23.655793186219885
+      },
+      "first_unresolved_time": null,
+      "first_sustained_unresolved": null,
+      "final_states": {
+        "two resolved": 10
+      },
+      "cycles": 0,
+      "cycle_intervals": [],
+      "relative_phase_slope": -7.630638686939782e-17,
+      "initial_energy": 106.7382956995923,
+      "initial_charge": 124.2567612667349,
+      "initial_component_energy_sum": 112.86842731286704,
+      "initial_component_charge_sum": 133.2321797468339,
+      "initial_charge_excess": -8.975418480099009,
+      "initial_energy_excess": -6.130131613274742,
+      "max_relative_energy_drift": 0.00011219208004082225,
+      "max_charge_drift_over_controls": 2.5492296856413097e-14,
+      "estimated_group_return": 272.699652019243,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 36.4
+    },
+    "rest_d10_opposite_p0": {
+      "case": {
+        "name": "rest_d10_opposite_p0",
+        "distance": 10,
+        "phase_pi": 0,
+        "right_sign": -1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "approach to an unresolved structure",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 9.106771174266612,
+      "distance_min": 8.096216819098245,
+      "distance_max": 13.212009364225732,
+      "distance_last": null,
+      "distance_last_resolved": 9.549804038021495,
+      "distance_span": 5.115792545127487,
+      "early_delta": 1.0261380666754256,
+      "median_initial_distance": 10.582080021875132,
+      "median_late_distance": null,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 6.606004682112866,
+      "resolved_fraction": 0.22406639004149378,
+      "longest_resolved_turns": 0.49323362484578204,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 0.49122120169457606,
+        "right": -0.49122120169457606
+      },
+      "first_unresolved_time": 4.800000000000001,
+      "first_sustained_unresolved": 24.8,
+      "final_states": {
+        "overlap or shallow saddle": 7,
+        "multiple maxima": 2,
+        "no compact maxima": 1
+      },
+      "cycles": 0,
+      "cycle_intervals": [],
+      "relative_phase_slope": -1.5448398951902977,
+      "initial_energy": 111.28106099394597,
+      "initial_charge": 2.0585319119135225e-15,
+      "initial_component_energy_sum": 112.86842731286703,
+      "initial_component_charge_sum": 0.0,
+      "initial_charge_excess": 2.0585319119135225e-15,
+      "initial_energy_excess": -1.587366318921056,
+      "max_relative_energy_drift": 0.00565984031161838,
+      "max_charge_drift_over_controls": 1.066401280099339e-15,
+      "estimated_group_return": 272.699652019243,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 36.4
+    },
+    "rest_d10_opposite_p0.5": {
+      "case": {
+        "name": "rest_d10_opposite_p0.5",
+        "distance": 10,
+        "phase_pi": 0.5,
+        "right_sign": -1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "approach to an unresolved structure",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 9.99241913999867,
+      "distance_min": 8.0,
+      "distance_max": 13.259573576093572,
+      "distance_last": null,
+      "distance_last_resolved": 9.338226366323388,
+      "distance_span": 5.2595735760935725,
+      "early_delta": 1.4375722360825822,
+      "median_initial_distance": 10.11842677662407,
+      "median_late_distance": null,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 6.629786788046787,
+      "resolved_fraction": 0.2074688796680498,
+      "longest_resolved_turns": 0.49323362484578204,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 0.4908498161941668,
+        "right": -0.49084981619416673
+      },
+      "first_unresolved_time": 4.800000000000001,
+      "first_sustained_unresolved": 24.8,
+      "final_states": {
+        "multiple maxima": 2,
+        "overlap or shallow saddle": 7,
+        "one maximum": 1
+      },
+      "cycles": 0,
+      "cycle_intervals": [],
+      "relative_phase_slope": -1.5439809983952573,
+      "initial_energy": 112.69462304162595,
+      "initial_charge": -1.538370149106851e-14,
+      "initial_component_energy_sum": 112.86842731286704,
+      "initial_component_charge_sum": 0.0,
+      "initial_charge_excess": -1.538370149106851e-14,
+      "initial_energy_excess": -0.17380427124109588,
+      "max_relative_energy_drift": 0.005638428273933678,
+      "max_charge_drift_over_controls": 2.390132935378065e-14,
+      "estimated_group_return": 272.699652019243,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 36.4
+    },
+    "rest_d14_same_p0": {
+      "case": {
+        "name": "rest_d14_same_p0",
+        "distance": 14,
+        "phase_pi": 0,
+        "right_sign": 1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "approach to an unresolved structure",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 13.953690613679091,
+      "distance_min": 11.04894847451715,
+      "distance_max": 14.22268769197565,
+      "distance_last": null,
+      "distance_last_resolved": 12.72051094730234,
+      "distance_span": 3.1737392174585004,
+      "early_delta": -0.21032604988002568,
+      "median_initial_distance": 14.004987512521764,
+      "median_late_distance": null,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 7.111343845987832,
+      "resolved_fraction": 0.24896265560165975,
+      "longest_resolved_turns": 5.524216598272759,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 5.486718839181974,
+        "right": 5.486718839181974
+      },
+      "first_unresolved_time": 45.6,
+      "first_sustained_unresolved": 45.6,
+      "final_states": {
+        "overlap or shallow saddle": 9,
+        "multiple maxima": 1
+      },
+      "cycles": 0,
+      "cycle_intervals": [],
+      "relative_phase_slope": 9.181845932607345e-18,
+      "initial_energy": 113.57711184792414,
+      "initial_charge": 134.26946455991322,
+      "initial_component_energy_sum": 112.86842731286706,
+      "initial_component_charge_sum": 133.2321797468339,
+      "initial_charge_excess": 1.0372848130793102,
+      "initial_energy_excess": 0.7086845350570883,
+      "max_relative_energy_drift": 0.00040023256355745844,
+      "max_charge_drift_over_controls": 4.309158129703302e-14,
+      "estimated_group_return": 269.70295254650404,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 36.0
+    },
+    "rest_d14_same_p0.5": {
+      "case": {
+        "name": "rest_d14_same_p0.5",
+        "distance": 14,
+        "phase_pi": 0.5,
+        "right_sign": 1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "separation",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 13.999966311445588,
+      "distance_min": 13.972636589128605,
+      "distance_max": 18.68726043694937,
+      "distance_last": 18.68726043694937,
+      "distance_last_resolved": 18.68726043694937,
+      "distance_span": 4.714623847820764,
+      "early_delta": -0.0005856736908036453,
+      "median_initial_distance": 14.000134188015942,
+      "median_late_distance": 18.494026643740586,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 9.599314738533604,
+      "resolved_fraction": 1.0,
+      "longest_resolved_turns": 23.675213992597538,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 23.579035776093836,
+        "right": 23.803627177476468
+      },
+      "first_unresolved_time": null,
+      "first_sustained_unresolved": null,
+      "final_states": {
+        "two resolved": 10
+      },
+      "cycles": 0,
+      "cycle_intervals": [],
+      "relative_phase_slope": 0.007806286598659509,
+      "initial_energy": 112.86662301775871,
+      "initial_charge": 133.232179746834,
+      "initial_component_energy_sum": 112.86842731286706,
+      "initial_component_charge_sum": 133.2321797468339,
+      "initial_charge_excess": 8.526512829121202e-14,
+      "initial_energy_excess": -0.0018042951083430125,
+      "max_relative_energy_drift": 2.2851606470494486e-05,
+      "max_charge_drift_over_controls": 3.8398438779534376e-14,
+      "estimated_group_return": 269.70295254650404,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 36.0
+    },
+    "rest_d14_same_p1": {
+      "case": {
+        "name": "rest_d14_same_p1",
+        "distance": 14,
+        "phase_pi": 1,
+        "right_sign": 1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "separation",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 14.044939528808602,
+      "distance_min": 13.766548706608363,
+      "distance_max": 26.361769929739804,
+      "distance_last": 26.361769929739804,
+      "distance_last_resolved": 26.361769929739804,
+      "distance_span": 12.59522122313144,
+      "early_delta": 0.25006144773095507,
+      "median_initial_distance": 14.004357442133538,
+      "median_late_distance": 26.063630061171533,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 13.180884964869916,
+      "resolved_fraction": 1.0,
+      "longest_resolved_turns": 23.675213992597538,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 23.681317503798788,
+        "right": 23.68131750379879
+      },
+      "first_unresolved_time": null,
+      "first_sustained_unresolved": null,
+      "final_states": {
+        "two resolved": 10
+      },
+      "cycles": 0,
+      "cycle_intervals": [],
+      "relative_phase_slope": 3.093502170380993e-17,
+      "initial_energy": 112.1501523663506,
+      "initial_charge": 132.19489493375482,
+      "initial_component_energy_sum": 112.86842731286706,
+      "initial_component_charge_sum": 133.2321797468339,
+      "initial_charge_excess": -1.0372848130790828,
+      "initial_energy_excess": -0.7182749465164591,
+      "max_relative_energy_drift": 1.7092288779368543e-05,
+      "max_charge_drift_over_controls": 3.690516616033026e-14,
+      "estimated_group_return": 269.70295254650404,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 36.0
+    },
+    "rest_d14_opposite_p0": {
+      "case": {
+        "name": "rest_d14_opposite_p0",
+        "distance": 14,
+        "phase_pi": 0,
+        "right_sign": -1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "approach to an unresolved structure",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 13.953690613679091,
+      "distance_min": 8.029275112030476,
+      "distance_max": 14.192472100805595,
+      "distance_last": null,
+      "distance_last_resolved": 13.496214427119748,
+      "distance_span": 6.16319698877512,
+      "early_delta": 0.021648600411904084,
+      "median_initial_distance": 14.030845171792727,
+      "median_late_distance": 12.126904066503727,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 7.096236050402799,
+      "resolved_fraction": 0.6846473029045643,
+      "longest_resolved_turns": 13.021367695928646,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 13.009406053489307,
+        "right": -13.00940605348931
+      },
+      "first_unresolved_time": 106.4,
+      "first_sustained_unresolved": 125.60000000000001,
+      "final_states": {
+        "overlap or shallow saddle": 4,
+        "multiple maxima": 3,
+        "two resolved": 3
+      },
+      "cycles": 9,
+      "cycle_intervals": [
+        [
+          19.200000000000003,
+          34.4
+        ],
+        [
+          34.4,
+          44.0
+        ],
+        [
+          44.0,
+          52.0
+        ],
+        [
+          52.0,
+          60.0
+        ],
+        [
+          60.0,
+          68.0
+        ],
+        [
+          68.0,
+          76.0
+        ],
+        [
+          76.0,
+          84.0
+        ],
+        [
+          84.0,
+          92.0
+        ],
+        [
+          92.0,
+          101.60000000000001
+        ]
+      ],
+      "relative_phase_slope": -1.5476014183310964,
+      "initial_energy": 112.77363448665832,
+      "initial_charge": 4.543788681731452e-16,
+      "initial_component_energy_sum": 112.86842731286706,
+      "initial_component_charge_sum": 0.0,
+      "initial_charge_excess": 4.543788681731452e-16,
+      "initial_energy_excess": -0.09479282620873164,
+      "max_relative_energy_drift": 0.005290063030590624,
+      "max_charge_drift_over_controls": 9.514639743751643e-16,
+      "estimated_group_return": 269.70295254650404,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 36.0
+    },
+    "rest_d14_opposite_p0.5": {
+      "case": {
+        "name": "rest_d14_opposite_p0.5",
+        "distance": 14,
+        "phase_pi": 0.5,
+        "right_sign": -1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "approach to an unresolved structure",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 13.999966311445588,
+      "distance_min": 8.259755587850538,
+      "distance_max": 14.240415665418565,
+      "distance_last": 10.453893081741471,
+      "distance_last_resolved": 10.453893081741471,
+      "distance_span": 5.980660077568027,
+      "early_delta": 0.031539786218912624,
+      "median_initial_distance": 14.00247354008782,
+      "median_late_distance": 10.44481533568498,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 7.120207832709299,
+      "resolved_fraction": 0.6348547717842323,
+      "longest_resolved_turns": 12.133547171206239,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 12.121950862974423,
+        "right": -12.121950862974426
+      },
+      "first_unresolved_time": 99.2,
+      "first_sustained_unresolved": 107.2,
+      "final_states": {
+        "multiple maxima": 2,
+        "overlap or shallow saddle": 5,
+        "one maximum": 1,
+        "two resolved": 2
+      },
+      "cycles": 9,
+      "cycle_intervals": [
+        [
+          12.0,
+          20.0
+        ],
+        [
+          20.0,
+          35.2
+        ],
+        [
+          35.2,
+          44.800000000000004
+        ],
+        [
+          44.800000000000004,
+          52.800000000000004
+        ],
+        [
+          52.800000000000004,
+          61.6
+        ],
+        [
+          61.6,
+          69.60000000000001
+        ],
+        [
+          69.60000000000001,
+          77.60000000000001
+        ],
+        [
+          77.60000000000001,
+          85.60000000000001
+        ],
+        [
+          85.60000000000001,
+          94.4
+        ]
+      ],
+      "relative_phase_slope": -1.5475547491730388,
+      "initial_energy": 112.86662301775871,
+      "initial_charge": 0.0,
+      "initial_component_energy_sum": 112.86842731286706,
+      "initial_component_charge_sum": 0.0,
+      "initial_charge_excess": 0.0,
+      "initial_energy_excess": -0.0018042951083430125,
+      "max_relative_energy_drift": 0.004063921026329687,
+      "max_charge_drift_over_controls": 2.30930718394016e-14,
+      "estimated_group_return": 269.70295254650404,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 36.0
+    },
+    "rest_d18_same_p0": {
+      "case": {
+        "name": "rest_d18_same_p0",
+        "distance": 18,
+        "phase_pi": 0,
+        "right_sign": 1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "approach",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 17.99681917445458,
+      "distance_min": 13.357775570136763,
+      "distance_max": 18.05372852129566,
+      "distance_last": 13.357775570136763,
+      "distance_last_resolved": 13.357775570136763,
+      "distance_span": 4.6959529511588975,
+      "early_delta": -0.009136784990481317,
+      "median_initial_distance": 17.999950228549253,
+      "median_late_distance": 13.678616793217692,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 9.026864260647844,
+      "resolved_fraction": 1.0,
+      "longest_resolved_turns": 23.675213992597538,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 23.65794057291546,
+        "right": 23.65794057291546
+      },
+      "first_unresolved_time": null,
+      "first_sustained_unresolved": null,
+      "final_states": {
+        "two resolved": 10
+      },
+      "cycles": 0,
+      "cycle_intervals": [],
+      "relative_phase_slope": -1.2859750930968852e-17,
+      "initial_energy": 112.9419464829329,
+      "initial_charge": 133.33558806977723,
+      "initial_component_energy_sum": 112.86842731286706,
+      "initial_component_charge_sum": 133.2321797468339,
+      "initial_charge_excess": 0.10340832294332358,
+      "initial_energy_excess": 0.0735191700658504,
+      "max_relative_energy_drift": 2.3140981766651417e-05,
+      "max_charge_drift_over_controls": 3.6478516840557657e-14,
+      "estimated_group_return": 266.70625307376514,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 35.6
+    },
+    "rest_d18_same_p0.5": {
+      "case": {
+        "name": "rest_d18_same_p0.5",
+        "distance": 18,
+        "phase_pi": 0.5,
+        "right_sign": 1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "weak",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 17.999999835118636,
+      "distance_min": 17.99350287822574,
+      "distance_max": 18.081781600460253,
+      "distance_last": 18.071173659849705,
+      "distance_last_resolved": 18.071173659849705,
+      "distance_span": 0.08827872223451294,
+      "early_delta": -3.5133419089561357e-06,
+      "median_initial_distance": 18.00000088452485,
+      "median_late_distance": 18.071201878519993,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 9.13106105912559,
+      "resolved_fraction": 1.0,
+      "longest_resolved_turns": 23.675213992597538,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 23.66495082068232,
+        "right": 23.686036563330536
+      },
+      "first_unresolved_time": null,
+      "first_sustained_unresolved": null,
+      "final_states": {
+        "two resolved": 10
+      },
+      "cycles": 0,
+      "cycle_intervals": [],
+      "relative_phase_slope": 0.0006941001676535181,
+      "initial_energy": 112.86841405605594,
+      "initial_charge": 133.23217974683405,
+      "initial_component_energy_sum": 112.86842731286706,
+      "initial_component_charge_sum": 133.2321797468339,
+      "initial_charge_excess": 1.4210854715202004e-13,
+      "initial_energy_excess": -1.3256811115525124e-05,
+      "max_relative_energy_drift": 2.272131482242966e-05,
+      "max_charge_drift_over_controls": 8.10633707567948e-15,
+      "estimated_group_return": 266.70625307376514,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 35.6
+    },
+    "rest_d18_same_p1": {
+      "case": {
+        "name": "rest_d18_same_p1",
+        "distance": 18,
+        "phase_pi": 1,
+        "right_sign": 1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "separation",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 18.003174277011038,
+      "distance_min": 17.945092677484684,
+      "distance_max": 20.299835153991392,
+      "distance_last": 20.299835153991392,
+      "distance_last_resolved": 20.299835153991392,
+      "distance_span": 2.3547424765067078,
+      "early_delta": 0.009221317389364714,
+      "median_initial_distance": 18.000091879065064,
+      "median_late_distance": 20.222887348107683,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 10.149917576995712,
+      "resolved_fraction": 1.0,
+      "longest_resolved_turns": 23.675213992597538,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 23.6780643151479,
+        "right": 23.6780643151479
+      },
+      "first_unresolved_time": null,
+      "first_sustained_unresolved": null,
+      "final_states": {
+        "two resolved": 10
+      },
+      "cycles": 0,
+      "cycle_intervals": [],
+      "relative_phase_slope": 1.8561013022285955e-17,
+      "initial_energy": 112.79483456537889,
+      "initial_charge": 133.12877142389078,
+      "initial_component_energy_sum": 112.86842731286706,
+      "initial_component_charge_sum": 133.2321797468339,
+      "initial_charge_excess": -0.10340832294312463,
+      "initial_energy_excess": -0.07359274748816347,
+      "max_relative_energy_drift": 2.2303499337995946e-05,
+      "max_charge_drift_over_controls": 3.413194558180833e-14,
+      "estimated_group_return": 266.70625307376514,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 35.6
+    },
+    "rest_d18_opposite_p0": {
+      "case": {
+        "name": "rest_d18_opposite_p0",
+        "distance": 18,
+        "phase_pi": 0,
+        "right_sign": -1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "weak",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 17.99681917445458,
+      "distance_min": 17.90049832346285,
+      "distance_max": 18.111308881447687,
+      "distance_last": 17.938730509058004,
+      "distance_last_resolved": 17.938730509058004,
+      "distance_span": 0.21081055798483916,
+      "early_delta": 0.0025496024639046766,
+      "median_initial_distance": 18.001965255616206,
+      "median_late_distance": 17.947909969193933,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 9.055654440723849,
+      "resolved_fraction": 1.0,
+      "longest_resolved_turns": 23.675213992597538,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 23.675158294666808,
+        "right": -23.6751582946668
+      },
+      "first_unresolved_time": null,
+      "first_sustained_unresolved": null,
+      "final_states": {
+        "two resolved": 10
+      },
+      "cycles": 0,
+      "cycle_intervals": [],
+      "relative_phase_slope": -1.5495457102131502,
+      "initial_energy": 112.86184674040925,
+      "initial_charge": 4.798696483924688e-16,
+      "initial_component_energy_sum": 112.86842731286706,
+      "initial_component_charge_sum": 0.0,
+      "initial_charge_excess": 4.798696483924688e-16,
+      "initial_energy_excess": -0.006580572457806966,
+      "max_relative_energy_drift": 2.6690447223322032e-05,
+      "max_charge_drift_over_controls": 1.3923356918606642e-15,
+      "estimated_group_return": 266.70625307376514,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 35.6
+    },
+    "rest_d18_opposite_p0.5": {
+      "case": {
+        "name": "rest_d18_opposite_p0.5",
+        "distance": 18,
+        "phase_pi": 0.5,
+        "right_sign": -1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "weak",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 17.999999835118636,
+      "distance_min": 17.890400695996213,
+      "distance_max": 18.092304187017408,
+      "distance_last": 17.90594228549824,
+      "distance_last_resolved": 17.90594228549824,
+      "distance_span": 0.20190349102119498,
+      "early_delta": -0.0027228626281292634,
+      "median_initial_distance": 17.99999675000377,
+      "median_late_distance": 17.90220864561199,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 9.04615209350871,
+      "resolved_fraction": 1.0,
+      "longest_resolved_turns": 23.675213992597538,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 23.675094344036797,
+        "right": -23.67509434403679
+      },
+      "first_unresolved_time": null,
+      "first_sustained_unresolved": null,
+      "final_states": {
+        "two resolved": 10
+      },
+      "cycles": 0,
+      "cycle_intervals": [],
+      "relative_phase_slope": -1.5495401484869096,
+      "initial_energy": 112.86841405605594,
+      "initial_charge": -3.845925372767127e-14,
+      "initial_component_energy_sum": 112.86842731286706,
+      "initial_component_charge_sum": 0.0,
+      "initial_charge_excess": -3.845925372767127e-14,
+      "initial_energy_excess": -1.3256811115525124e-05,
+      "max_relative_energy_drift": 2.6937827637706537e-05,
+      "max_charge_drift_over_controls": 2.846221104206247e-14,
+      "estimated_group_return": 266.70625307376514,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 35.6
+    },
+    "headon_same": {
+      "case": {
+        "name": "headon_same",
+        "distance": 18,
+        "phase_pi": 0.0,
+        "right_sign": 1,
+        "speed_fraction": 0.08
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "approach to an unresolved structure",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 17.998106416751728,
+      "distance_min": 11.26593552516093,
+      "distance_max": 17.998106416751728,
+      "distance_last": null,
+      "distance_last_resolved": 12.311251466055696,
+      "distance_span": 6.732170891590798,
+      "early_delta": -1.8239803399781138,
+      "median_initial_distance": 17.373121916183436,
+      "median_late_distance": null,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 8.999053208375864,
+      "resolved_fraction": 0.23651452282157676,
+      "longest_resolved_turns": 5.129629698396133,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 5.0964326407528455,
+        "right": 5.096432640752846
+      },
+      "first_unresolved_time": 42.400000000000006,
+      "first_sustained_unresolved": 42.400000000000006,
+      "final_states": {
+        "multiple maxima": 3,
+        "overlap or shallow saddle": 7
+      },
+      "cycles": 0,
+      "cycle_intervals": [],
+      "relative_phase_slope": 2.2720737468824358e-17,
+      "initial_energy": 113.28270704484852,
+      "initial_charge": 133.3166732431663,
+      "initial_component_energy_sum": 113.22193134279011,
+      "initial_component_charge_sum": 133.23217790939356,
+      "initial_charge_excess": 0.0844953337727361,
+      "initial_energy_excess": 0.06077570205840743,
+      "max_relative_energy_drift": 0.0004416084071193297,
+      "max_charge_drift_over_controls": 3.327864694226313e-14,
+      "estimated_group_return": 266.70625307376514,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 35.6
+    },
+    "headon_opposite": {
+      "case": {
+        "name": "headon_opposite",
+        "distance": 18,
+        "phase_pi": 0.0,
+        "right_sign": -1,
+        "speed_fraction": 0.08
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "approach to an unresolved structure",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 17.99866924205747,
+      "distance_min": 8.083071271006709,
+      "distance_max": 17.99866924205747,
+      "distance_last": 10.989343953437864,
+      "distance_last_resolved": 10.989343953437864,
+      "distance_span": 9.915597971050762,
+      "early_delta": -1.7693044195263283,
+      "median_initial_distance": 17.376205270869537,
+      "median_late_distance": 9.548060903522678,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 8.999334621028735,
+      "resolved_fraction": 0.42323651452282157,
+      "longest_resolved_turns": 5.524216598272759,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 5.513303703068522,
+        "right": -5.513303703068522
+      },
+      "first_unresolved_time": 45.6,
+      "first_sustained_unresolved": 57.6,
+      "final_states": {
+        "overlap or shallow saddle": 4,
+        "one maximum": 1,
+        "two resolved": 4,
+        "multiple maxima": 1
+      },
+      "cycles": 1,
+      "cycle_intervals": [
+        [
+          31.200000000000003,
+          40.0
+        ]
+      ],
+      "relative_phase_slope": -1.5446067644698918,
+      "initial_energy": 113.21902610854364,
+      "initial_charge": -4.757885913602832e-15,
+      "initial_component_energy_sum": 113.22193134279011,
+      "initial_component_charge_sum": -2.842170943040401e-14,
+      "initial_charge_excess": 2.3663823516801175e-14,
+      "initial_energy_excess": -0.0029052342464694902,
+      "max_relative_energy_drift": 0.0057652006283913865,
+      "max_charge_drift_over_controls": 8.375380281509703e-16,
+      "estimated_group_return": 266.70625307376514,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 35.6
+    }
+  },
+  "boundary": {
+    "boundary_d14_p0.125": {
+      "case": {
+        "name": "boundary_d14_p0.125",
+        "distance": 14,
+        "phase_pi": 0.125,
+        "right_sign": 1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "approach to an unresolved structure",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 13.957260089836431,
+      "distance_min": 10.628988143097802,
+      "distance_max": 14.206290391831638,
+      "distance_last": null,
+      "distance_last_resolved": 11.58853593140429,
+      "distance_span": 3.5773022487338366,
+      "early_delta": -0.1974850265302912,
+      "median_initial_distance": 14.004300824906348,
+      "median_late_distance": null,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 7.115995821853765,
+      "resolved_fraction": 0.2697095435684647,
+      "longest_resolved_turns": 6.017450223118541,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 5.9680715368697905,
+        "right": 5.988649172225916
+      },
+      "first_unresolved_time": 49.6,
+      "first_sustained_unresolved": 49.6,
+      "final_states": {
+        "overlap or shallow saddle": 9,
+        "one maximum": 1
+      },
+      "cycles": 0,
+      "cycle_intervals": [],
+      "relative_phase_slope": 0.0021665618295482318,
+      "initial_energy": 113.52323709086733,
+      "initial_charge": 134.19050595502245,
+      "initial_component_energy_sum": 112.86842731286706,
+      "initial_component_charge_sum": 133.232179746834,
+      "initial_charge_excess": 0.9583262081884527,
+      "initial_energy_excess": 0.6548097780002706,
+      "max_relative_energy_drift": 0.0003375087228660719,
+      "max_charge_drift_over_controls": 2.901215374453708e-14,
+      "estimated_group_return": 269.70295254650404,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 36.0
+    },
+    "boundary_d14_p0.25": {
+      "case": {
+        "name": "boundary_d14_p0.25",
+        "distance": 14,
+        "phase_pi": 0.25,
+        "right_sign": 1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "approach to an unresolved structure",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 13.967382322542047,
+      "distance_min": 8.067801498112832,
+      "distance_max": 24.75423593155845,
+      "distance_last": 24.542464403800693,
+      "distance_last_resolved": 24.542464403800693,
+      "distance_span": 16.68643443344562,
+      "early_delta": -0.15736645659021598,
+      "median_initial_distance": 14.002676799943618,
+      "median_late_distance": 19.4357533074363,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 19.415115687596533,
+      "resolved_fraction": 0.8713692946058091,
+      "longest_resolved_turns": 10.061965946853954,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 9.980107980183409,
+        "right": 10.375723287504899
+      },
+      "first_unresolved_time": 82.4,
+      "first_sustained_unresolved": 82.4,
+      "final_states": {
+        "two resolved": 7,
+        "multiple maxima": 3
+      },
+      "cycles": 0,
+      "cycle_intervals": [],
+      "relative_phase_slope": 0.019959267857251144,
+      "initial_energy": 113.36962777314812,
+      "initial_charge": 133.96565087218417,
+      "initial_component_energy_sum": 112.86842731286708,
+      "initial_component_charge_sum": 133.23217974683365,
+      "initial_charge_excess": 0.7334711253505191,
+      "initial_energy_excess": 0.5012004602810407,
+      "max_relative_energy_drift": 0.00019842537218313965,
+      "max_charge_drift_over_controls": 3.6478516840557657e-14,
+      "estimated_group_return": 269.70295254650404,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 36.0
+    },
+    "boundary_d14_p0.375": {
+      "case": {
+        "name": "boundary_d14_p0.375",
+        "distance": 14,
+        "phase_pi": 0.375,
+        "right_sign": 1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "approach and separation",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 13.982413970456893,
+      "distance_min": 10.883494874093515,
+      "distance_max": 25.288501741333686,
+      "distance_last": 25.288501741333686,
+      "distance_last_resolved": 25.288501741333686,
+      "distance_span": 14.405006867240171,
+      "early_delta": -0.08926538238133475,
+      "median_initial_distance": 14.001115551875253,
+      "median_late_distance": 24.58815331514097,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 16.172296870207603,
+      "resolved_fraction": 1.0,
+      "longest_resolved_turns": 23.675213992597538,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 23.44467058039666,
+        "right": 24.055296783115704
+      },
+      "first_unresolved_time": null,
+      "first_sustained_unresolved": null,
+      "final_states": {
+        "two resolved": 10
+      },
+      "cycles": 0,
+      "cycle_intervals": [],
+      "relative_phase_slope": 0.02155744883935639,
+      "initial_energy": 113.13921620122905,
+      "initial_charge": 133.62913145944333,
+      "initial_component_energy_sum": 112.86842731286707,
+      "initial_component_charge_sum": 133.23217974683385,
+      "initial_charge_excess": 0.3969517126094786,
+      "initial_energy_excess": 0.27078888836197734,
+      "max_relative_energy_drift": 2.508192800845034e-05,
+      "max_charge_drift_over_controls": 3.02921017038549e-14,
+      "estimated_group_return": 269.70295254650404,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 36.0
+    }
+  },
+  "followup": {
+    "check_half_dt": {
+      "case": {
+        "name": "check_half_dt",
+        "distance": 14,
+        "phase_pi": 0.5,
+        "right_sign": -1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          320,
+          320
+        ],
+        "a": 1.0,
+        "dt": 0.1,
+        "c0": 1.0
+      },
+      "outcome": "approach to an unresolved structure",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 13.999966311445588,
+      "distance_min": 8.231086298687963,
+      "distance_max": 14.23375871842756,
+      "distance_last": null,
+      "distance_last_resolved": 10.540810704813701,
+      "distance_span": 6.002672419739596,
+      "early_delta": 0.04294809444429859,
+      "median_initial_distance": 14.002025222164015,
+      "median_late_distance": 10.511808472586,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 7.116879359213805,
+      "resolved_fraction": 0.6431535269709544,
+      "longest_resolved_turns": 12.133547171206239,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 12.11449604070264,
+        "right": -12.11449604070264
+      },
+      "first_unresolved_time": 99.2,
+      "first_sustained_unresolved": 115.2,
+      "final_states": {
+        "overlap or shallow saddle": 4,
+        "multiple maxima": 3,
+        "two resolved": 2,
+        "one maximum": 1
+      },
+      "cycles": 8,
+      "cycle_intervals": [
+        [
+          12.0,
+          20.0
+        ],
+        [
+          20.0,
+          35.2
+        ],
+        [
+          35.2,
+          45.6
+        ],
+        [
+          45.6,
+          53.6
+        ],
+        [
+          53.6,
+          61.6
+        ],
+        [
+          61.6,
+          69.60000000000001
+        ],
+        [
+          69.60000000000001,
+          77.60000000000001
+        ],
+        [
+          85.60000000000001,
+          94.4
+        ]
+      ],
+      "relative_phase_slope": -1.5467249895720272,
+      "initial_energy": 112.86662301775871,
+      "initial_charge": 1.0768591043747957e-13,
+      "initial_component_energy_sum": 112.86842731286706,
+      "initial_component_charge_sum": 0.0,
+      "initial_charge_excess": 1.0768591043747957e-13,
+      "initial_energy_excess": -0.0018042951083430125,
+      "max_relative_energy_drift": 0.0008411548383492048,
+      "max_charge_drift_over_controls": 4.3530440417272016e-14,
+      "estimated_group_return": 272.35527082298165,
+      "maximum_sampled_group_speed": 0.6609014742255225,
+      "strict_earliest_return": 18.0
+    },
+    "check_fine": {
+      "case": {
+        "name": "check_fine",
+        "distance": 14,
+        "phase_pi": 0.5,
+        "right_sign": -1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          400,
+          400
+        ],
+        "a": 0.8,
+        "dt": 0.1,
+        "c0": 1.0
+      },
+      "outcome": "approach to an unresolved structure",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 13.971193781451056,
+      "distance_min": 8.12145824058224,
+      "distance_max": 14.376370049083393,
+      "distance_last": null,
+      "distance_last_resolved": 10.291689753734616,
+      "distance_span": 6.254911808501152,
+      "early_delta": -0.08253000228678253,
+      "median_initial_distance": 13.969415680905422,
+      "median_late_distance": 10.453960880859665,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 7.188185024541715,
+      "resolved_fraction": 0.6390041493775933,
+      "longest_resolved_turns": 12.133547171206239,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 12.117515319383774,
+        "right": -12.117515319383774
+      },
+      "first_unresolved_time": 99.2,
+      "first_sustained_unresolved": 111.2,
+      "final_states": {
+        "overlap or shallow saddle": 4,
+        "one maximum": 2,
+        "multiple maxima": 2,
+        "two resolved": 2
+      },
+      "cycles": 8,
+      "cycle_intervals": [
+        [
+          24.8,
+          32.800000000000004
+        ],
+        [
+          32.800000000000004,
+          40.800000000000004
+        ],
+        [
+          40.800000000000004,
+          48.800000000000004
+        ],
+        [
+          48.800000000000004,
+          56.800000000000004
+        ],
+        [
+          56.800000000000004,
+          69.60000000000001
+        ],
+        [
+          69.60000000000001,
+          77.60000000000001
+        ],
+        [
+          77.60000000000001,
+          85.60000000000001
+        ],
+        [
+          85.60000000000001,
+          94.4
+        ]
+      ],
+      "relative_phase_slope": -1.5469455529015892,
+      "initial_energy": 112.93243897863847,
+      "initial_charge": 0.0,
+      "initial_component_energy_sum": 112.93424327202389,
+      "initial_component_charge_sum": 7.105427357601002e-14,
+      "initial_charge_excess": -7.105427357601002e-14,
+      "initial_energy_excess": -0.0018042933854189869,
+      "max_relative_energy_drift": 0.0008303844633469088,
+      "max_charge_drift_over_controls": 8.631266530694744e-14,
+      "estimated_group_return": 251.30997392468964,
+      "maximum_sampled_group_speed": 0.7162469407359885,
+      "strict_earliest_return": 22.5
+    },
+    "check_larger_torus": {
+      "case": {
+        "name": "check_larger_torus",
+        "distance": 14,
+        "phase_pi": 0.5,
+        "right_sign": -1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          480,
+          480
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "approach to an unresolved structure",
+      "end": 192.0,
+      "turns": 23.675213992597538,
+      "period": 8.109747183701575,
+      "distance_first": 13.999966311445588,
+      "distance_min": 8.259755587850538,
+      "distance_max": 14.240415665418565,
+      "distance_last": 10.453893081741471,
+      "distance_last_resolved": 10.453893081741471,
+      "distance_span": 5.980660077568027,
+      "early_delta": 0.031539786218912624,
+      "median_initial_distance": 14.00247354008782,
+      "median_late_distance": 10.44481533568498,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 7.120207832709299,
+      "resolved_fraction": 0.6348547717842323,
+      "longest_resolved_turns": 12.133547171206239,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 12.121950862974423,
+        "right": -12.121950862974426
+      },
+      "first_unresolved_time": 99.2,
+      "first_sustained_unresolved": 107.2,
+      "final_states": {
+        "multiple maxima": 2,
+        "overlap or shallow saddle": 5,
+        "one maximum": 1,
+        "two resolved": 2
+      },
+      "cycles": 9,
+      "cycle_intervals": [
+        [
+          12.0,
+          20.0
+        ],
+        [
+          20.0,
+          35.2
+        ],
+        [
+          35.2,
+          44.800000000000004
+        ],
+        [
+          44.800000000000004,
+          52.800000000000004
+        ],
+        [
+          52.800000000000004,
+          61.6
+        ],
+        [
+          61.6,
+          69.60000000000001
+        ],
+        [
+          69.60000000000001,
+          77.60000000000001
+        ],
+        [
+          77.60000000000001,
+          85.60000000000001
+        ],
+        [
+          85.60000000000001,
+          94.4
+        ]
+      ],
+      "relative_phase_slope": -1.5475547491730388,
+      "initial_energy": 112.86662301775871,
+      "initial_charge": 0.0,
+      "initial_component_energy_sum": 112.86842731286706,
+      "initial_component_charge_sum": 0.0,
+      "initial_charge_excess": 0.0,
+      "initial_energy_excess": -0.0018042951083430125,
+      "max_relative_energy_drift": 0.004063921026329562,
+      "max_charge_drift_over_controls": 2.30930718394016e-14,
+      "estimated_group_return": 509.43891036561877,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 68.0
+    },
+    "check_extended": {
+      "case": {
+        "name": "check_extended",
+        "distance": 14,
+        "phase_pi": 0.5,
+        "right_sign": -1,
+        "speed_fraction": 0.0
+      },
+      "grid": {
+        "shape": [
+          480,
+          480
+        ],
+        "a": 1.0,
+        "dt": 0.2,
+        "c0": 1.0
+      },
+      "outcome": "approach to an unresolved structure",
+      "end": 320.0,
+      "turns": 39.45868998766256,
+      "period": 8.109747183701575,
+      "distance_first": 13.999966311445588,
+      "distance_min": 8.23312458101445,
+      "distance_max": 14.240415665418565,
+      "distance_last": null,
+      "distance_last_resolved": 10.163125821857193,
+      "distance_span": 6.007291084404114,
+      "early_delta": 0.031539786218912624,
+      "median_initial_distance": 14.00247354008782,
+      "median_late_distance": 10.336472677353862,
+      "measured_motion_threshold": 1.0078892741404744,
+      "max_resolved_center_radius": 7.120207832709299,
+      "resolved_fraction": 0.43640897755610975,
+      "longest_resolved_turns": 12.133547171206239,
+      "actual_phase_turns_in_longest_resolved_segment": {
+        "left": 12.121950862974423,
+        "right": -12.121950862974426
+      },
+      "first_unresolved_time": 99.2,
+      "first_sustained_unresolved": 107.2,
+      "final_states": {
+        "multiple maxima": 5,
+        "overlap or shallow saddle": 3,
+        "two resolved": 2
+      },
+      "cycles": 9,
+      "cycle_intervals": [
+        [
+          12.0,
+          20.0
+        ],
+        [
+          20.0,
+          35.2
+        ],
+        [
+          35.2,
+          44.800000000000004
+        ],
+        [
+          44.800000000000004,
+          52.800000000000004
+        ],
+        [
+          52.800000000000004,
+          61.6
+        ],
+        [
+          61.6,
+          69.60000000000001
+        ],
+        [
+          69.60000000000001,
+          77.60000000000001
+        ],
+        [
+          77.60000000000001,
+          85.60000000000001
+        ],
+        [
+          85.60000000000001,
+          94.4
+        ]
+      ],
+      "relative_phase_slope": -1.5475547491730388,
+      "initial_energy": 112.86662301775871,
+      "initial_charge": 0.0,
+      "initial_component_energy_sum": 112.86842731286706,
+      "initial_component_charge_sum": 0.0,
+      "initial_charge_excess": 0.0,
+      "initial_energy_excess": -0.0018042951083430125,
+      "max_relative_energy_drift": 0.004205002770488402,
+      "max_charge_drift_over_controls": 4.341497505807501e-14,
+      "estimated_group_return": 509.43891036561877,
+      "maximum_sampled_group_speed": 0.6674009249823216,
+      "strict_earliest_return": 68.0
+    }
+  },
+  "bound_pair_found": false,
+  "tentative_case": null,
+  "demo": {
+    "case": "rest_d14_opposite_p0.5",
+    "outcome": "approach to an unresolved structure",
+    "replay_csv_identical": true,
+    "overview_times": [
+      0.0,
+      69.60000000000001,
+      115.2,
+      192.0
+    ]
+  },
+  "elapsed_seconds": 68.40731624999898
+}

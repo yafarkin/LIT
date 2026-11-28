@@ -45,6 +45,14 @@
 сгустка надолго.
 [Отчёт E7](results_E7/REPORT.md) · [График замедления](results_E7/E7_clock_rate.png) · [Сравнение с E6](results_E7/E7_E6_comparison.png)
 
+### E8. Могут ли два сгустка образовать связанную пару?
+
+Ставим два сгустка рядом и меняем их начальное расстояние, фазу и знак
+заряда. При одинаковой фазе они могут сблизиться, а при сдвиге на π
+разойтись. В исследованном диапазоне связанная пара с двумя ядрами и
+восстанавливающим движением не обнаружена.
+[Отчёт E8](results_E8/REPORT.md) · [Кадры](results_E8/E8_overview.png) · [Карта исходов](results_E8/outcomes.csv)
+
 ### С чего началась лаборатория
 
 В E1–E5 проверили, как волны распространяются и встречаются, и нашли
@@ -70,6 +78,7 @@ python run_lab.py quick
 | Волны и устойчивый сгусток, E1–E5 | `python run_lab.py full` | `results/` и `results_bundle.zip` |
 | Столкновение, E6 | `python run_e6.py` | `results_E6/` и `results_E6.zip` |
 | Движущиеся часы, E7 | `python run_e7.py` | `results_E7/` и `results_E7.zip` |
+| Два сгустка, E8 | `python run_e8.py` | `results_E8/` и `results_E8.zip` |
 
 Каждый полный запуск собирает отчёт, таблицы и графики. E7 использует
 сохранённые измерения E6 для сравнения. В каждом архиве находятся исходники,
@@ -115,6 +124,17 @@ python render_video.py runs/e7.h5 --output videos/e7_phase.mp4 --view phase --fp
 ```sh
 python run_e7.py --video videos/e7_clocks.mp4 --view phase \
   --save-every 1 --fps 60 --sim-units-per-second 12
+```
+
+### E8. Посмотрите сближение двух сгустков
+
+Расчёт перебирает начальные условия, выбирает показательный исход и
+записывает повтор. На видео расстояние между ядрами показано рядом с
+полем.
+
+```sh
+python run_e8.py --record runs/e8_pair.h5 --video E8_pair.mp4 \
+  --save-every 5 --fps 30 --sim-units-per-second 6
 ```
 
 <details>
