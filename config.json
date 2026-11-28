@@ -1,0 +1,19 @@
+{
+  "base": {"a": 1.0, "c0": 1.0, "dt": 0.2},
+  "e1": {"shape": [48, 48], "steps": 20},
+  "collision": {"shape": [208, 208], "offset": 38, "wavelength": 10, "sigma_long": 8, "sigma_transverse": 12,
+    "free": {"amplitude": 0.7, "end": 82, "frames": [16, 40, 67]},
+    "massive": {"amplitudes": [0.08, 0.7], "end": 137, "frames": [28, 75, 122]}},
+  "e3": {"shape": [288, 288], "directions_deg": [0, 30], "wavelengths": [8, 16],
+    "detectors": [38, 87], "detector_sigma": [2.0, 12.0], "sigma_long": 14, "sigma_transverse": 20, "end": 132},
+  "e5": {"omega_squared": 0.60, "profile_boundary": 40, "guess_width": 3, "guess_amplitude": 1.1,
+    "tolerance": 1e-8, "radius": 6, "bump_sigma": 2.5, "bump_end": 60, "turns": 24, "sample_interval": 1.0,
+    "runs": {
+      "linear_bump": {"mode": "massive", "n": 256, "a": 1.0, "dt": 0.2},
+      "linear_profile": {"mode": "massive", "n": 256, "a": 1.0, "dt": 0.2},
+      "qball": {"mode": "nonlinear", "n": 256, "a": 1.0, "dt": 0.2},
+      "qball_dt": {"mode": "nonlinear", "n": 256, "a": 1.0, "dt": 0.1},
+      "qball_fine": {"mode": "nonlinear", "n": 344, "a": 0.75, "dt": 0.1},
+      "qball_larger": {"mode": "nonlinear", "n": 320, "a": 1.0, "dt": 0.2}
+    }}
+}

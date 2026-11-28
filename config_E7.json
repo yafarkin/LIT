@@ -1,0 +1,19 @@
+{
+  "demo": {
+    "cases": ["base_v0", "base_v0.148"],
+    "camera": {"xlim": [-14, 44], "ylim": [-18, 18], "view": "energy"}
+  },
+  "shape": [456, 408],
+  "fine_shape": [608, 544],
+  "fine_a": 0.75,
+  "speed_fractions": [0, 0.1, 0.148, 0.2, 0.3],
+  "angle_check_deg": 30,
+  "end": 224,
+  "late_start": 48,
+  "sample_interval": 0.4,
+  "core_radius": 6,
+  "tracking_radius": 8,
+  "near_radius": 18,
+  "e6_speed_windows": [8, 12, 20],
+  "e6_boundary_shifts": [0, 4, 8, 12]
+}

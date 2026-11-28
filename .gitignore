@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.mpl-cache/
+.field-lab-*/
+/runs/
+/videos/
+*.h5
+*.hdf5
+*.mp4

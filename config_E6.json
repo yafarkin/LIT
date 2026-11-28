@@ -1,0 +1,26 @@
+{
+  "mode": "nonlinear",
+  "demo": {
+    "case": "A0.2",
+    "camera": {"xlim": [-88, 88], "ylim": [-43, 43], "view": "energy", "show_tracks": ["SP"]}
+  },
+  "shape": [456, 408],
+  "fine_shape": [608, 544],
+  "fine_a": 0.75,
+  "end": 316,
+  "sample_interval": 0.4,
+  "offset": 49,
+  "wavelength": 14,
+  "sigmas": [8, 11],
+  "amplitudes": [0.08, 0.2],
+  "phase_check": 1.5707963267948966,
+  "tracking_radius": 8,
+  "core_radius": 6,
+  "shell_radii": [8, 18],
+  "detector_x": 36,
+  "detector_half_height": 118,
+  "flux_guard_end": 296,
+  "background_end": 25,
+  "leave_fraction": 0.01,
+  "frame_times": [0, 124, 280]
+}
