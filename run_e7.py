@@ -88,8 +88,9 @@ def record_demo(args, cfg, base, e5):
             solution, diagnostics = profile(e5, base["c0"], out)
             if not diagnostics["accepted"]:
                 raise RuntimeError(f"E5 profile rejected: {diagnostics}")
-            for case in cases:
-                evolve(out, cfg, base, e5, solution, case, recorder=recorder)
+            for i, case in enumerate(cases, 1):
+                evolve(out, cfg, base, e5, solution, case, recorder=recorder,
+                       progress_label=f"E7 case {i}/{len(cases)}: {case.name}")
 
 
 def run(args):
@@ -118,7 +119,10 @@ def run(args):
         if not diagnostics["accepted"]:
             raise RuntimeError(f"E5 profile rejected: {diagnostics}")
         derivative_error = verify_boost(solution, e5, base["c0"])
-        results = [evolve(out, cfg, base, e5, solution, case) for case in clock_cases(cfg)]
+        cases = list(clock_cases(cfg))
+        results = [evolve(out, cfg, base, e5, solution, case,
+                          progress_label=f"E7 case {i}/{len(cases)}: {case.name}")
+                   for i, case in enumerate(cases, 1)]
         clocks = clock_ratios(results, cfg, e5)
         comparison = analyze_e6(out, e6, trajectories, cfg, clocks)
         clock_table(out, clocks)

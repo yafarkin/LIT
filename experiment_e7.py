@@ -8,6 +8,7 @@ from scipy.ndimage import map_coordinates
 
 from experiment_e6 import MODE, Core
 from experiments import table
+from progress import track_progress
 from field import Grid, norm2
 
 
@@ -144,7 +145,7 @@ class ClockReader:
                                     template_coherence=coherent, kx=kx, ky=ky, valid=valid)
 
 
-def evolve(out, cfg, base, e5, solution, case, recorder=None):
+def evolve(out, cfg, base, e5, solution, case, recorder=None, progress_label=None):
     start = perf_counter()
     grid = make_grid(cfg, base, case.resolution)
     x, y = grid.images(*grid.xy(), (0, 0))
@@ -161,7 +162,8 @@ def evolve(out, cfg, base, e5, solution, case, recorder=None):
     center = np.zeros(2)
     rows = []
     lost = False
-    for step in range(steps + 1):
+    label = progress_label or f"E7 {case.name}"
+    for step in track_progress(range(steps + 1), label, "steps", first=0):
         following = grid.step(previous, current, MODE)
         if recorder is not None:
             recorder.save(case.name, step, previous, current, following)

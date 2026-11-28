@@ -77,7 +77,8 @@ def record_demo(args, cfg, base, e5):
             solution, diagnostics = profile(e5, base["c0"], out)
             if not diagnostics["accepted"]:
                 raise RuntimeError(f"E5 profile rejected: {diagnostics}")
-            run_case(out, cfg, base, e5, solution, cases[name], recorder=recorder)
+            run_case(out, cfg, base, e5, solution, cases[name], recorder=recorder,
+                     progress_label=f"E6 case 1/1: {name}")
 
 
 def run(args):
@@ -102,8 +103,10 @@ def run(args):
         if not profile_stats["accepted"]:
             raise RuntimeError(f"E5 profile rejected: {profile_stats}")
         reference = reference_e5(profile_stats, out)
-        cases = [run_case(out, cfg, base, e5, solution, Case(f"A{amp:g}", amp), capture=True)
-                 for amp in cfg["amplitudes"]]
+        total_cases = len(cfg["amplitudes"]) + 4
+        cases = [run_case(out, cfg, base, e5, solution, Case(f"A{amp:g}", amp), capture=True,
+                          progress_label=f"E6 case {i}/{total_cases}: A{amp:g}")
+                 for i, amp in enumerate(cfg["amplitudes"], 1)]
         # Use the largest late position change to select the signal for verification.
         signal = max(cases, key=lambda run: abs(run["rows"][-1]["delta_x"] or 0))
         primary = signal["case"]
@@ -111,7 +114,9 @@ def run(args):
                   Case("dt_half", primary.amplitude, half_dt=True),
                   Case("fine", primary.amplitude, fine=True, half_dt=True),
                   Case("mirror", primary.amplitude, direction=-1))
-        cases.extend(run_case(out, cfg, base, e5, solution, case) for case in checks)
+        cases.extend(run_case(out, cfg, base, e5, solution, case,
+                              progress_label=f"E6 case {i}/{total_cases}: {case.name}")
+                     for i, case in enumerate(checks, len(cases) + 1))
         cleared = [timing(run, cfg)["cleared"] for run in cases]
         late_start = max(cleared) if all(t is not None for t in cleared) else None
         stats = {}

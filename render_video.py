@@ -4,11 +4,13 @@ import argparse
 from pathlib import Path
 import shutil
 import subprocess
+import sys
 from tempfile import NamedTemporaryFile, TemporaryFile, TemporaryDirectory
 
 import numpy as np
 
 from field_history import HistoryReader, require_hdf5
+from progress import track_progress
 from video_timing import add_timing_arguments, plan_video
 
 WIDTH, HEIGHT = 960, 540
@@ -135,12 +137,13 @@ def encode(history, plan, output, view, binary):
                                   stdin=subprocess.PIPE, stderr=errors) as process:
                 last, frame = None, None
                 try:
-                    for index in plan.indices:
+                    for index in track_progress(plan.indices, "Rendering", "frames sent"):
                         if index != last:
                             frame = painter.frame(index)
                             last = index
                         process.stdin.write(frame)
                     process.stdin.close()
+                    print("Finalizing MP4...", file=sys.stderr, flush=True)
                 except BrokenPipeError:
                     pass
                 except BaseException:

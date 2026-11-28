@@ -7,6 +7,7 @@ import numpy as np
 from scipy.ndimage import map_coordinates
 
 from experiments import table
+from progress import track_progress
 from field import EDGES, Grid, norm2
 
 MODE = "nonlinear"
@@ -118,7 +119,7 @@ class Detectors:
                 for i, j in self.cuts]
 
 
-def run_case(out, cfg, base, e5, solution, case, capture=False, recorder=None):
+def run_case(out, cfg, base, e5, solution, case, capture=False, recorder=None, progress_label=None):
     tic = perf_counter()
     shape = tuple(cfg["fine_shape"] if case.fine else cfg["shape"])
     a = cfg["fine_a"] if case.fine else base["a"]
@@ -157,7 +158,8 @@ def run_case(out, cfg, base, e5, solution, case, capture=False, recorder=None):
     centered_near = rho <= core.shell[1]
     plot_mask = (abs(x) <= 90) & (abs(y) <= 48)
     phase_valid_previous = False
-    for step in range(steps + 1):
+    label = progress_label or f"E6 {case.name}"
+    for step in track_progress(range(steps + 1), label, "steps", first=0):
         following = [grid.step(prev, current, MODE) for prev, current in states]
         if recorder is not None:
             for track, (previous, current), after in zip(RUNS, states, following):

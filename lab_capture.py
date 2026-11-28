@@ -7,7 +7,7 @@ from field_history import HistorySpec, HistoryWriter, require_hdf5
 from video_timing import add_timing_arguments, plan_video, positive_int
 
 CAPTURE_SOURCES = ("field_history.py", "video_timing.py", "render_video.py",
-                   "lab_capture.py", "requirements-video.txt")
+                   "lab_capture.py", "progress.py", "requirements-video.txt")
 
 
 def capture_arguments(parser):
