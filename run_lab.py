@@ -23,7 +23,8 @@ from report import report
 ROOT = Path(__file__).resolve().parent
 SOURCE = ("README.md", "AGENTS.md", "MODEL.md", "EXPERIMENTS.md",
           "requirements.txt", "config.json", "run_lab.py",
-          "field.py", "experiments.py", "localization.py", "report.py")
+          "field.py", "experiments.py", "localization.py", "report.py",
+          "docs/images/e6-collision.png", "docs/images/e7-clocks.png")
 
 
 def verify_kernel(base):
